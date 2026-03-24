@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pro Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+
+<h1> Calculator</h1>
+<button class="toggle-btn" onclick="toggleMode()">🌙  dark mode/ ☀️light mode</button>
+
+<div class="history" id="history"></div>
+
+<div class="calculator">
+  <input type="text" id="display" class="display" readonly>
+
+  <div class="buttons">
+    <button onclick="playSound(); clearDisplay()" class="clear">C</button>
+    <button onclick="playSound(); backspace()" class="extra">⌫</button>
+    <button onclick="playSound(); appendValue('(')" class="extra">(</button>
+    <button onclick="playSound(); appendValue(')')" class="extra">)</button>
+
+    <button onclick="playSound(); percentage()" class="extra">%</button>
+    <button onclick="playSound(); appendFunc('Math.sin(')" class="extra">sin</button>
+    <button onclick="playSound(); appendFunc('Math.cos(')" class="extra">cos</button>
+    <button onclick="playSound(); appendFunc('Math.tan(')" class="extra">tan</button>
+
+    <button onclick="playSound(); appendValue('7')" class="number">7</button>
+    <button onclick="playSound(); appendValue('8')" class="number">8</button>
+    <button onclick="playSound(); appendValue('9')" class="number">9</button>
+    <button onclick="playSound(); appendValue('/')" class="operator">÷</button>
+
+    <button onclick="playSound(); appendValue('4')" class="number">4</button>
+    <button onclick="playSound(); appendValue('5')" class="number">5</button>
+    <button onclick="playSound(); appendValue('6')" class="number">6</button>
+    <button onclick="playSound(); appendValue('*')" class="operator">×</button>
+
+    <button onclick="playSound(); appendValue('1')" class="number">1</button>
+    <button onclick="playSound(); appendValue('2')" class="number">2</button>
+    <button onclick="playSound(); appendValue('3')" class="number">3</button>
+    <button onclick="playSound(); appendValue('-')" class="operator">−</button>
+
+    <button onclick="playSound(); appendValue('0')" class="number">0</button>
+    <button onclick="playSound(); appendValue('.')" class="number">.</button>
+    <button onclick="playSound(); appendValue('+')" class="operator">+</button>
+    <button onclick="playSound(); calculate()" class="equal">=</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
